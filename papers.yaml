@@ -77,7 +77,7 @@ categories:
     description: Overviews of one or more of these areas.
 
 # Date of the last citation-count refresh (scripts/refresh_metadata.py).
-citations_updated: '2026-11-28'
+citations_updated: '2026-11-29'
 
 papers:
   - title: Learning to Interpret Weight Differences in Language Models
@@ -510,7 +510,7 @@ papers:
     url: https://arxiv.org/abs/2202.05262
     code: https://github.com/kmeng01/rome
     category: model-editing
-    citations: 3883
+    citations: 3885
     note: Locates factual recall in mid-layer MLPs and rewrites a single fact with a closed-form rank-one weight update (ROME), the template for most later locate-then-edit methods.
   - title: Mass-Editing Memory in a Transformer
     authors: Kevin Meng et al.
@@ -520,7 +520,7 @@ papers:
     url: https://arxiv.org/abs/2210.07229
     code: https://github.com/kmeng01/memit
     category: model-editing
-    citations: 1423
+    citations: 1424
     note: Extends ROME to thousands of simultaneous edits by spreading a least-squares weight update across several MLP layers (MEMIT).
   - title: 'Transformer-Patcher: One Mistake worth One Neuron'
     authors: Zeyu Huang et al.
@@ -1006,7 +1006,7 @@ papers:
     url: https://arxiv.org/abs/2203.05482
     code: https://github.com/mlfoundations/model-soups
     category: task-arithmetic-merging
-    citations: 1990
+    citations: 1991
     note: Shows that averaging the weights of several fine-tuned models beats selecting the best one, establishing weight-space ensembling (model soups).
   - title: 'Git Re-Basin: Merging Models modulo Permutation Symmetries'
     authors: Samuel K. Ainsworth et al.
@@ -1026,7 +1026,7 @@ papers:
     url: https://arxiv.org/abs/2212.04089
     code: https://github.com/mlfoundations/task_vectors
     category: task-arithmetic-merging
-    citations: 1483
+    citations: 1484
     note: Introduces task vectors, the weight difference from fine-tuning, and shows that adding, negating, and combining them edits model behaviour.
   - title: Dataless Knowledge Fusion by Merging Weights of Language Models
     authors: Xisen Jin et al.
@@ -1063,7 +1063,7 @@ papers:
     url: https://arxiv.org/abs/2306.01708
     code: https://github.com/prateeky2806/ties-merging
     category: task-arithmetic-merging
-    citations: 1168
+    citations: 1169
     note: Resolves interference between task vectors by trimming small deltas and electing a sign per parameter before merging (TIES-Merging).
   - title: 'LoraHub: Efficient Cross-Task Generalization via Dynamic LoRA Composition'
     authors: Chengsong Huang et al.
@@ -1072,7 +1072,7 @@ papers:
     venue: COLM 2024
     url: https://arxiv.org/abs/2307.13269
     category: task-arithmetic-merging
-    citations: 470
+    citations: 472
     note: Composes many LoRA modules for a new task with a few examples and gradient-free search over the combination weights (LoraHub).
   - title: 'AdaMerging: Adaptive Model Merging for Multi-Task Learning'
     authors: Enneng Yang et al.
@@ -1108,7 +1108,7 @@ papers:
     venue: ICML 2024
     url: https://arxiv.org/abs/2311.03099
     category: task-arithmetic-merging
-    citations: 962
+    citations: 963
     note: Shows that most fine-tuning delta parameters can be randomly dropped and the rest rescaled, which makes merging LLM deltas easy (DARE).
   - title: Evolutionary Optimization of Model Merging Recipes
     authors: Takuya Akiba et al.
@@ -1752,6 +1752,7 @@ papers:
     authors: Daniel Saragih et al.
     year: 2025
     date: '2025-03-25'
+    venue: ICLR 2025 Workshop
     url: https://arxiv.org/abs/2503.19371
     category: weight-generation
     citations: 4
@@ -2107,6 +2108,7 @@ papers:
     authors: Dominik Honegger et al.
     year: 2023
     date: '2023-04-26'
+    venue: ICLR 2023 Workshop
     url: https://arxiv.org/abs/2304.13718
     category: benchmarks-datasets
     citations: 5
@@ -2173,6 +2175,7 @@ papers:
     year: 2024
     date: '2024-06-05'
     url: https://arxiv.org/abs/2406.03280
+    code: https://github.com/tanganke/fusion_bench
     category: benchmarks-datasets
     citations: 16
     note: A unified benchmark and library for comparing model fusion and merging methods (FusionBench).
@@ -2197,6 +2200,7 @@ papers:
     authors: Damian Falk et al.
     year: 2025
     date: '2025-04-14'
+    venue: ICLR 2025 Workshop
     url: https://arxiv.org/abs/2504.10231
     category: benchmarks-datasets
     citations: 7
@@ -2302,7 +2306,7 @@ papers:
     url: https://arxiv.org/abs/2408.07666
     code: https://github.com/EnnengYang/Awesome-Model-Merging-Methods-Theories-Applications
     category: surveys
-    citations: 349
+    citations: 350
     note: Comprehensive survey of model merging methods, theory, and applications across LLMs, multimodal models, and other settings.
   - title: Symmetry in Neural Network Parameter Spaces
     authors: Bo Zhao et al.
@@ -2677,3 +2681,21 @@ papers:
     category: wsp-critiques
     citations: 1
     note: Tests weight readers, including LLMs reading numerical weights, against function-preserving reparameterizations, showing that high accuracy can hide reliance on parameter coordinates rather than the encoded function.
+  - title: 'dspy-wsp: Weight-space programming as a DSPy optimizer'
+    authors: Drew Breunig
+    year: 2026
+    date: '2026-11-08'
+    venue: Software (Cmpnd)
+    url: https://github.com/cmpnd-ai/dspy-wsp
+    code: https://github.com/cmpnd-ai/dspy-wsp
+    category: benchmarks-datasets
+    note: Packages weight-space programming as a drop-in DSPy optimizer, where a frontier writer model edits a small student model's weights in a sandbox against your program's metric and returns the edit as a patch.
+  - title: 'wsplab: Weight-space programming, end to end'
+    authors: Ahmed Dawod
+    year: 2026
+    date: '2026-11-09'
+    venue: Software (open source)
+    url: https://github.com/Ahmedn1/wsplab
+    code: https://github.com/Ahmedn1/wsplab
+    category: benchmarks-datasets
+    note: An independent open-source harness that runs a whole weight-space programming job on any PyTorch network, from baseline scoring through a sandboxed LLM editor to held-out verification and a shareable weight patch.
